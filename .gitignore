@@ -1,0 +1,16 @@
+# Sırlar ve ortam değişkenleri
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.log
+
+# Django
+db.sqlite3
+/media/
+/staticfiles/
+
+# Editör / sistem
+.vscode/
+.DS_Store
