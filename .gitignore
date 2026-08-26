@@ -14,3 +14,10 @@ db.sqlite3
 # Editör / sistem
 .vscode/
 .DS_Store
+
+# Geçici test dosyaları
+*.HEIC
+*.heic
+*.Zone.Identifier
+test.*
+image0*
